@@ -1,0 +1,442 @@
+[
+  {
+    "title": "۱. سازمان‌های اصلی ایمنی و بهداشت حرفه‌ای",
+    "items": [
+      {
+        "name": "OSHA – آمریکا",
+        "description": "ایمنی و بهداشت شغلی",
+        "url": "https://www.osha.gov/"
+      },
+      {
+        "name": "NIOSH – آمریکا",
+        "description": "تحقیقات بهداشت حرفه‌ای و اندازه‌گیری",
+        "url": "https://www.cdc.gov/niosh/"
+      },
+      {
+        "name": "HSE – انگلستان",
+        "description": "ایمنی، بهداشت و ارزیابی ریسک",
+        "url": "https://www.hse.gov.uk/"
+      },
+      {
+        "name": "ILO",
+        "description": "سازمان بین‌المللی کار",
+        "url": "https://www.ilo.org/"
+      },
+      {
+        "name": "WHO",
+        "description": "سازمان جهانی بهداشت",
+        "url": "https://www.who.int/"
+      },
+      {
+        "name": "EU-OSHA",
+        "description": "آژانس ایمنی و بهداشت شغلی اروپا",
+        "url": "https://osha.europa.eu/"
+      },
+      {
+        "name": "CCOHS – کانادا",
+        "description": "مرکز کانادایی ایمنی و سلامت شغلی",
+        "url": "https://www.ccohs.ca/"
+      },
+      {
+        "name": "WorkSafeBC – کانادا",
+        "description": "ایمنی محیط کار بریتیش کلمبیا",
+        "url": "https://www.worksafebc.com/"
+      },
+      {
+        "name": "Safe Work Australia",
+        "description": "ایمنی و سلامت شغلی استرالیا",
+        "url": "https://www.safeworkaustralia.gov.au/"
+      },
+      {
+        "name": "MSHA – آمریکا",
+        "description": "ایمنی و بهداشت معادن",
+        "url": "https://www.msha.gov/"
+      },
+      {
+        "name": "KOSHA – کره جنوبی",
+        "description": "ایمنی و بهداشت حرفه‌ای",
+        "url": "https://www.kosha.or.kr/"
+      },
+      {
+        "name": "JISHA – ژاپن",
+        "description": "انجمن ایمنی و بهداشت صنعتی ژاپن",
+        "url": "https://www.jisha.or.jp/english/"
+      },
+      {
+        "name": "DGUV – آلمان",
+        "description": "بیمه حوادث و پیشگیری شغلی",
+        "url": "https://www.dguv.de/en/"
+      },
+      {
+        "name": "INRS – فرانسه",
+        "description": "تحقیقات ایمنی و بهداشت حرفه‌ای",
+        "url": "https://www.inrs.fr/"
+      },
+      {
+        "name": "FIOH – فنلاند",
+        "description": "مؤسسه بهداشت حرفه‌ای فنلاند",
+        "url": "https://www.ttl.fi/en"
+      },
+      {
+        "name": "NIOH – آفریقای جنوبی",
+        "description": "مؤسسه ملی بهداشت حرفه‌ای",
+        "url": "https://www.nioh.ac.za/"
+      },
+      {
+        "name": "IRSST – کانادا",
+        "description": "تحقیقات ایمنی و بهداشت کار",
+        "url": "https://www.irsst.qc.ca/en"
+      },
+      {
+        "name": "WorkSafe New Zealand",
+        "description": "ایمنی و سلامت شغلی نیوزیلند",
+        "url": "https://www.worksafe.govt.nz/"
+      }
+    ]
+  },
+  {
+    "title": "۲. انجمن‌های مهندسی ایمنی و مدیریت ریسک",
+    "items": [
+      {
+        "name": "ASSP (سابقاً ASSE)",
+        "description": "انجمن متخصصان ایمنی آمریکا",
+        "url": "https://www.assp.org/"
+      },
+      {
+        "name": "CSSE",
+        "description": "انجمن مهندسی ایمنی کانادا",
+        "url": "https://www.csse.org/"
+      },
+      {
+        "name": "NSC",
+        "description": "شورای ملی ایمنی آمریکا",
+        "url": "https://www.nsc.org/"
+      },
+      {
+        "name": "BCSP",
+        "description": "گواهینامه‌های حرفه‌ای ایمنی",
+        "url": "https://www.bcsp.org/"
+      },
+      {
+        "name": "IOSH",
+        "description": "مؤسسه متخصصان ایمنی و بهداشت انگلستان",
+        "url": "https://iosh.com/"
+      },
+      {
+        "name": "IIRSM",
+        "description": "مؤسسه بین‌المللی مدیریت ریسک و ایمنی",
+        "url": "https://www.iirsm.org/"
+      },
+      {
+        "name": "INSHPO",
+        "description": "شبکه بین‌المللی سازمان‌های حرفه‌ای ایمنی",
+        "url": "https://www.inshpo.org/"
+      },
+      {
+        "name": "APOSHO",
+        "description": "سازمان ایمنی و بهداشت منطقه آسیا و اقیانوسیه",
+        "url": "https://www.aposho.org/"
+      },
+      {
+        "name": "IALI",
+        "description": "انجمن بین‌المللی بازرسان کار",
+        "url": "https://www.iali-aiit.org/"
+      },
+      {
+        "name": "ISSA",
+        "description": "انجمن بین‌المللی تأمین اجتماعی",
+        "url": "https://www.issa.int/"
+      }
+    ]
+  },
+  {
+    "title": "۳. بهداشت حرفه‌ای و اندازه‌گیری عوامل زیان‌آور",
+    "items": [
+      {
+        "name": "ACGIH",
+        "description": "حدود مواجهه شغلی TLV و BEI",
+        "url": "https://www.acgih.org/"
+      },
+      {
+        "name": "AIHA",
+        "description": "بهداشت صنعتی، نمونه‌برداری و ارزیابی مواجهه",
+        "url": "https://www.aiha.org/"
+      },
+      {
+        "name": "IOHA",
+        "description": "انجمن بین‌المللی بهداشت حرفه‌ای",
+        "url": "https://ioha.net/"
+      },
+      {
+        "name": "BOHS",
+        "description": "انجمن بهداشت حرفه‌ای بریتانیا",
+        "url": "https://www.bohs.org/"
+      },
+      {
+        "name": "OHTA",
+        "description": "آموزش تخصصی بهداشت حرفه‌ای",
+        "url": "https://ohtatraining.org/"
+      },
+      {
+        "name": "ICOH",
+        "description": "کمیسیون بین‌المللی بهداشت حرفه‌ای",
+        "url": "https://www.icohweb.org/"
+      },
+      {
+        "name": "AIOH",
+        "description": "مؤسسه بهداشت حرفه‌ای استرالیا",
+        "url": "https://www.aioh.org.au/"
+      },
+      {
+        "name": "ACOEM",
+        "description": "پزشکی حرفه‌ای و محیطی آمریکا",
+        "url": "https://www.acoem.org/"
+      },
+      {
+        "name": "AAOHN",
+        "description": "انجمن پرستاران بهداشت حرفه‌ای آمریکا",
+        "url": "https://www.aaohn.org/"
+      }
+    ]
+  },
+  {
+    "title": "۴. ارگونومی و عوامل انسانی",
+    "items": [
+      {
+        "name": "IEA",
+        "description": "انجمن بین‌المللی ارگونومی",
+        "url": "https://iea.cc/"
+      },
+      {
+        "name": "CIEHF",
+        "description": "مؤسسه ارگونومی و عوامل انسانی انگلستان",
+        "url": "https://ergonomics.org.uk/"
+      },
+      {
+        "name": "HFESA",
+        "description": "انجمن ارگونومی استرالیا",
+        "url": "https://www.ergonomics.org.au/"
+      },
+      {
+        "name": "Human Factors and Ergonomics Society",
+        "description": "انجمن عوامل انسانی و ارگونومی آمریکا",
+        "url": "https://www.hfes.org/"
+      }
+    ]
+  },
+  {
+    "title": "۵. روشنایی، صدا، ارتعاش و پرتوها",
+    "items": [
+      {
+        "name": "CIE",
+        "description": "کمیسیون بین‌المللی روشنایی",
+        "url": "https://cie.co.at/"
+      },
+      {
+        "name": "ICNIRP",
+        "description": "حفاظت در برابر پرتوهای غیریون‌ساز",
+        "url": "https://www.icnirp.org/"
+      },
+      {
+        "name": "ICRP",
+        "description": "حفاظت در برابر پرتوهای یون‌ساز",
+        "url": "https://www.icrp.org/"
+      },
+      {
+        "name": "IEC",
+        "description": "استانداردهای الکتروتکنیک",
+        "url": "https://www.iec.ch/"
+      },
+      {
+        "name": "IAEA",
+        "description": "آژانس بین‌المللی انرژی اتمی",
+        "url": "https://www.iaea.org/"
+      }
+    ]
+  },
+  {
+    "title": "۶. حریق، آتش‌نشانی و حفاظت در برابر انفجار",
+    "items": [
+      {
+        "name": "NFPA",
+        "description": "انجمن ملی حفاظت در برابر آتش آمریکا",
+        "url": "https://www.nfpa.org/"
+      },
+      {
+        "name": "FPA Australia",
+        "description": "انجمن حفاظت در برابر آتش استرالیا",
+        "url": "https://www.fpaa.com.au/"
+      },
+      {
+        "name": "USFA",
+        "description": "اداره آتش‌نشانی آمریکا",
+        "url": "https://www.usfa.fema.gov/"
+      },
+      {
+        "name": "SFPE",
+        "description": "انجمن مهندسان حفاظت در برابر آتش",
+        "url": "https://www.sfpe.org/"
+      },
+      {
+        "name": "ICC",
+        "description": "شورای بین‌المللی کدهای ساختمانی",
+        "url": "https://www.iccsafe.org/"
+      }
+    ]
+  },
+  {
+    "title": "۷. استانداردها و مراجع فنی",
+    "items": [
+      {
+        "name": "ANSI",
+        "description": "مؤسسه استانداردهای ملی آمریکا",
+        "url": "https://www.ansi.org/"
+      },
+      {
+        "name": "ISO",
+        "description": "سازمان بین‌المللی استانداردسازی",
+        "url": "https://www.iso.org/"
+      },
+      {
+        "name": "ASTM International",
+        "description": "استانداردهای آزمون و اندازه‌گیری",
+        "url": "https://www.astm.org/"
+      },
+      {
+        "name": "BSI",
+        "description": "مؤسسه استاندارد بریتانیا",
+        "url": "https://www.bsigroup.com/"
+      },
+      {
+        "name": "ASME",
+        "description": "انجمن مهندسان مکانیک آمریکا",
+        "url": "https://www.asme.org/"
+      },
+      {
+        "name": "NIST",
+        "description": "مؤسسه ملی استاندارد و فناوری آمریکا",
+        "url": "https://www.nist.gov/"
+      },
+      {
+        "name": "AFNOR",
+        "description": "انجمن استانداردسازی فرانسه",
+        "url": "https://www.afnor.org/"
+      }
+    ]
+  },
+  {
+    "title": "۸. مواد شیمیایی، سمیت‌شناسی و ایمنی فرایند",
+    "items": [
+      {
+        "name": "ECHA",
+        "description": "آژانس مواد شیمیایی اروپا",
+        "url": "https://echa.europa.eu/"
+      },
+      {
+        "name": "ATSDR",
+        "description": "اطلاعات مواد سمی و بیماری‌ها",
+        "url": "https://www.atsdr.cdc.gov/"
+      },
+      {
+        "name": "IARC",
+        "description": "آژانس بین‌المللی تحقیقات سرطان",
+        "url": "https://www.iarc.who.int/"
+      },
+      {
+        "name": "IPCS",
+        "description": "برنامه بین‌المللی ایمنی شیمیایی",
+        "url": "https://www.who.int/teams/environment-climate-change-and-health/chemical-safety-and-health"
+      },
+      {
+        "name": "CCPS",
+        "description": "مرکز ایمنی فرایندهای شیمیایی",
+        "url": "https://www.aiche.org/ccps"
+      },
+      {
+        "name": "AIChE",
+        "description": "مؤسسه مهندسان شیمی آمریکا",
+        "url": "https://www.aiche.org/"
+      },
+      {
+        "name": "GHS",
+        "description": "نظام هماهنگ جهانی طبقه‌بندی و برچسب‌گذاری مواد شیمیایی",
+        "url": "https://unece.org/transport/dangerous-goods/ghs-rev10-2023"
+      }
+    ]
+  },
+  {
+    "title": "۹. منابع آموزشی و بانک‌های اطلاعاتی تخصصی",
+    "items": [
+      {
+        "name": "ILO Encyclopaedia",
+        "description": "دانشنامه ایمنی و بهداشت حرفه‌ای",
+        "url": "https://www.iloencyclopaedia.org/"
+      },
+      {
+        "name": "INTEROSH",
+        "description": "بانک اطلاعات سازمان‌های ایمنی و بهداشت کار",
+        "url": "https://www.ilo.org/"
+      },
+      {
+        "name": "NIOSH Pocket Guide",
+        "description": "اطلاعات عوامل شیمیایی و حدود مواجهه",
+        "url": "https://www.cdc.gov/niosh/npg/"
+      },
+      {
+        "name": "NIOSH Manual of Analytical Methods",
+        "description": "روش‌های نمونه‌برداری و آنالیز عوامل شیمیایی",
+        "url": "https://www.cdc.gov/niosh/nmam/"
+      },
+      {
+        "name": "PubMed",
+        "description": "مقالات علمی پزشکی و بهداشت حرفه‌ای",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/"
+      },
+      {
+        "name": "Google Scholar",
+        "description": "جست‌وجوی مقالات علمی",
+        "url": "https://scholar.google.com/"
+      },
+      {
+        "name": "ILO CIS",
+        "description": "شبکه اطلاعات ایمنی و بهداشت شغلی",
+        "url": "https://www.ilo.org/"
+      }
+    ]
+  },
+  {
+    "title": "۱۰. سایر انجمن‌ها و سازمان‌های تکمیلی معرفی‌شده",
+    "items": [
+      {
+        "name": "ISEA",
+        "description": "انجمن تجهیزات ایمنی و حفاظت فردی",
+        "url": "https://safetyequipment.org/"
+      },
+      {
+        "name": "WHSCC",
+        "description": "کمیسیون ایمنی و غرامت شغلی نیوفاندلند",
+        "url": "https://www.whscc.nf.ca/"
+      },
+      {
+        "name": "WorkplaceNL",
+        "description": "ایمنی و جبران خسارت شغلی نیوفاندلند",
+        "url": "https://workplacenl.ca/"
+      },
+      {
+        "name": "ASEAN-OSHNET",
+        "description": "شبکه ایمنی و بهداشت شغلی کشورهای آسه‌آن",
+        "url": "https://asean-osh.net/"
+      },
+      {
+        "name": "ALASEHT",
+        "description": "انجمن آمریکای لاتین ایمنی و بهداشت کار",
+        "url": "https://www.alaseht.com/"
+      },
+      {
+        "name": "CIHA",
+        "description": "انجمن بهداشت صنعتی کانادا",
+        "url": "https://ciha.ca/"
+      }
+    ]
+  }
+]
